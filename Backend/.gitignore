@@ -1,0 +1,64 @@
+# =========================
+# Java / Spring Boot
+# =========================
+target/
+bin/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+
+# =========================
+# Eclipse
+# =========================
+.project
+.classpath
+.settings/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Logs & Temp files
+# =========================
+*.log
+logs/
+tmp/
+*.tmp
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment files (if any)
+# =========================
+.env
+*.env
+
+# =========================
+# Python (since your project calls a Python script)
+# =========================
+__pycache__/
+*.pyc
+venv/
+
+src/main/resources/application.properties

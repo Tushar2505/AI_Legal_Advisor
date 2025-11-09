@@ -1,0 +1,92 @@
+# =========================
+# 🧠 PYTHON MODEL (Model/)
+# =========================
+Model/__pycache__/
+Model/*.pyc
+Model/*.pyo
+Model/*.pyd
+Model/*.so
+Model/*.pkl
+Model/*.joblib
+Model/*.h5
+Model/*.pt
+Model/*.pth
+Model/*.npy
+Model/*.npz
+Model/*.csv
+Model/logs/
+Model/checkpoints/
+Model/runs/
+Model/.ipynb_checkpoints/
+
+# Ignore local datasets
+Model/data/
+Model/dataset/
+Model/datasets/
+
+# =========================
+# ⚙️ BACKEND (Flask / FastAPI / Django)
+# =========================
+Backend/__pycache__/
+Backend/*.pyc
+Backend/*.db
+Backend/*.sqlite3
+Backend/*.log
+Backend/.env
+Backend/instance/
+Backend/config.json
+Backend/secrets.json
+
+# Flask or Django static/media
+Backend/staticfiles/
+Backend/media/
+Backend/migrations/
+
+# =========================
+# 🎨 FRONTEND (React / HTML / Node)
+# =========================
+Frontend/node_modules/
+Frontend/build/
+Frontend/dist/
+Frontend/.cache/
+Frontend/.next/
+Frontend/out/
+Frontend/coverage/
+Frontend/.env
+Frontend/package-lock.json
+Frontend/yarn.lock
+
+# =========================
+# 🌍 ROOT ENVIRONMENTS
+# =========================
+venv/
+.env/
+ENV/
+env/
+.venv/
+.env.local
+.env.production
+.env.development
+
+# =========================
+# 🧰 IDEs & OS FILES
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# 🚀 DEPLOYMENT & MISC
+# =========================
+*.log
+*.bak
+*.tmp
+*.zip
+*.tar
+*.gz
+*.rar
+__MACOSX/
